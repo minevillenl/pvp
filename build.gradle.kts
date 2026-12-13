@@ -16,10 +16,10 @@ java {
     withJavadocJar()
 }
 
-val minestomVersion = "2026.08.28-26.2"
+val minestomVersion = "2026.12.05a-26.2"
 val mcVersion = minestomVersion.split("-")[1]
 val date = LocalDate.now().format(DateTimeFormatter.ofPattern("yyyy.MM.dd"))
-version = "$date-$mcVersion"
+version = "2026.09.12-26.2-mineville"
 
 publishing {
     publications {
